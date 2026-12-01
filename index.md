@@ -177,3 +177,13 @@ https://gopalaggarwal13.github.io/backend-development/
 Made with ❤️ using GitHub Pages
 
 </div>
+
+---
+
+## 📝 Assignments
+
+| Assignment | Description | Source Code |
+|---|---|---|
+| **Assignment 01** | Notes App using LocalStorage and JSON | [View Assignment](https://github.com/gopalaggarwal13/backend-development/tree/main/Theory/Assignment-01) |
+| **Assignment 02** | PostgreSQL as SQL + NoSQL: Working with JSONB | [View Assignment](https://github.com/gopalaggarwal13/backend-development/tree/main/Theory/Assignment-02) |
+
