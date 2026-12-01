@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Notes App — Assignment 01 | Backend Development</title><link rel="stylesheet" href="style.css"></head>
+<body><main class="app" id="top">
+<header class="masthead">
+  <div class="masthead-text">
+    <p class="tagline">Backend Development · Assignment 01</p>
+    <h1>Notes App</h1>
+    <p class="lede">A simple notes application built with HTML, CSS and JavaScript, using localStorage and JSON for browser-side persistence.</p>
+    <p class="byline"><strong>Gopal Aggarwal</strong> · B.Tech Computer Science · SAP ID: <strong>590018885</strong></p>
+  </div>
+  <div class="accession-tag"><span class="t-label">Assignment</span><span class="t-number">01</span><span class="t-note">LocalStorage &amp; JSON</span></div>
+</header>
+<section class="composer"><textarea id="noteInput" placeholder="Write a note..." rows="4"></textarea><div class="bottom"><span>Saved locally in this browser</span><button id="saveBtn">Add Note</button></div></section>
+<div class="toolbar"><strong id="noteCount">0 notes</strong><input id="searchInput" type="search" placeholder="Search notes"><select id="filterSelect"><option value="all">All notes</option><option value="active">Active</option><option value="completed">Completed</option></select></div>
+<section id="notesList" class="grid"></section><p id="emptyState" class="empty">No notes yet. Write your first note above.</p><footer class="page-footer">
+  <p class="tagline">Assignment 01 · Backend Development</p>
+  <p>Built as part of the Backend Development coursework, UPES Dehradun.</p>
+  <address>Gopal Aggarwal · B.Tech CSE<br>SAP ID 590018885</address>
+  <ul class="foot-links"><li>© <time datetime="2026">2026</time></li><li><a href="./report.md">Read assignment report</a></li><li><a href="#top">Back to top</a></li></ul>
+</footer>
+</main><script src="script.js"></script></body></html>
