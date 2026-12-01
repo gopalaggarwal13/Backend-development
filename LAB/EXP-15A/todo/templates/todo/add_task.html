@@ -1,0 +1,10 @@
+<section class="panel add-panel" aria-labelledby="add-title">
+  <h2 id="add-title">Add a task</h2>
+  <form class="add-form" method="post" action="{% url 'add_task' %}">
+    {% csrf_token %}
+    <label for="task-title">Task title</label>
+    <input id="task-title" name="title" type="text" maxlength="200" aria-describedby="title-help" required>
+    <p class="panel-note" id="title-help">Up to 200 characters.</p>
+    <button class="button button-primary" type="submit">Add task</button>
+  </form>
+</section>

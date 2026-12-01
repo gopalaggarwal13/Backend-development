@@ -1,0 +1,23 @@
+<li class="task{% if task.completed %} is-completed{% endif %}">
+  <div class="task-details">
+    <h3>{{ task.title }}</h3>
+    <div class="task-meta">
+      <span class="task-state">{% if task.completed %}Completed{% else %}Pending{% endif %}</span>
+      <time datetime="{{ task.created_at|date:'c' }}">{{ task.created_at|date:'d M Y, H:i' }}</time>
+    </div>
+  </div>
+  <div class="task-actions">
+    <form method="post" action="{% url 'toggle_task' task.id %}">
+      {% csrf_token %}
+      {% if task.completed %}
+      <button class="button" type="submit" aria-label="Reopen task: {{ task.title }}">Reopen</button>
+      {% else %}
+      <button class="button" type="submit" aria-label="Complete task: {{ task.title }}">Complete</button>
+      {% endif %}
+    </form>
+    <form method="post" action="{% url 'delete_task' task.id %}">
+      {% csrf_token %}
+      <button class="button button-danger" type="submit" aria-label="Delete task: {{ task.title }}">Delete</button>
+    </form>
+  </div>
+</li>

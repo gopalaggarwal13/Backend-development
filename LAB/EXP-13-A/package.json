@@ -1,0 +1,1 @@
+{"name":"exp-13-a","version":"1.0.0","scripts":{"start":"node server.js"},"dependencies":{"express":"^4.21.2","mongoose":"^8.0.0","bcryptjs":"^3.0.2"}}

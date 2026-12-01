@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="An interactive task planner demonstrating ES6, DOM manipulation and browser event handling.">
+  <meta name="author" content="Gopal Aggarwal">
+  <title>Experiments 07 &amp; 08 — Interactive Task Planner | Backend Development Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Experiments 7 and 8 task planner home">LAB<span>·07/08</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#planner">Task planner</a>
+        <a href="#concepts">Core concepts</a>
+        <a href="#result">Learning outcome</a>
+      </nav>
+      <p class="student-id">UPES · SAP ID 590018885</p>
+    </div>
+  </header>
+
+  <main class="sheet" id="top">
+    <section class="masthead" aria-labelledby="page-title">
+      <div class="masthead-copy">
+        <p class="tagline">Backend Development Lab · Experiments 07 &amp; 08</p>
+        <h1 id="page-title">Interactive Task Planner</h1>
+        <p class="lede">A focused to-do application built with modern JavaScript, dynamic DOM updates and event handling. Add a task, mark progress and keep the list clear.</p>
+        <p class="byline"><strong>Gopal Aggarwal</strong> · B.Tech CSE · SAP ID 590018885 · UPES Dehradun</p>
+        <a class="button button-light" href="#planner">Open the planner <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="accession" aria-label="Combined experiments 7 and 8, ES6 and DOM events">
+        <span class="accession-label">Experiments</span>
+        <strong>07<span>/</span>08</strong>
+        <small>ES6 · DOM · Events</small>
+      </div>
+    </section>
+
+    <section class="objective-strip" aria-labelledby="objective-title">
+      <span class="objective-mark" aria-hidden="true">AIM</span>
+      <div>
+        <p class="eyebrow" id="objective-title">Assessment objective</p>
+        <p>Build an interactive to-do application using ES6 features, DOM element creation, event listeners and event delegation.</p>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Task summary">
+      <article class="stat-card">
+        <strong id="totalTasks">0</strong>
+        <span>Total tasks</span>
+      </article>
+      <article class="stat-card">
+        <strong id="activeTasks">0</strong>
+        <span>In progress</span>
+      </article>
+      <article class="stat-card">
+        <strong id="completedTasks">0</strong>
+        <span>Completed</span>
+      </article>
+    </section>
+
+    <section class="planner panel" id="planner" aria-labelledby="planner-title">
+      <div class="planner-intro">
+        <div>
+          <p class="eyebrow">DOM-powered workspace</p>
+          <h2 id="planner-title">Plan the next task</h2>
+          <p>Tasks are created as JavaScript objects and rendered as DOM elements. Use the status filters to focus the list.</p>
+        </div>
+        <div class="progress-block" aria-labelledby="progressLabel">
+          <div class="progress-meta">
+            <span id="progressLabel">Completion</span>
+            <strong id="progressValue">0%</strong>
+          </div>
+          <div class="progress-track" role="progressbar" aria-labelledby="progressLabel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span id="progressBar"></span>
+          </div>
+        </div>
+      </div>
+
+      <form id="taskForm" class="task-form" novalidate>
+        <label for="taskInput">New task</label>
+        <div class="entry-row">
+          <input id="taskInput" name="task" type="text" maxlength="120" autocomplete="off" placeholder="What needs to be done?" aria-describedby="taskHelp formMessage">
+          <button id="addBtn" class="button button-primary" type="submit">Add task</button>
+        </div>
+        <div class="form-meta">
+          <p id="taskHelp">Press Enter or select “Add task”. Maximum 120 characters.</p>
+          <p id="formMessage" class="form-message" role="status" aria-live="polite" aria-atomic="true"></p>
+        </div>
+      </form>
+
+      <div class="list-toolbar">
+        <div class="filter-group" aria-label="Filter tasks">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">All <span id="allCount">0</span></button>
+          <button class="filter-button" type="button" data-filter="active" aria-pressed="false">In progress <span id="activeCount">0</span></button>
+          <button class="filter-button" type="button" data-filter="completed" aria-pressed="false">Completed <span id="completedCount">0</span></button>
+        </div>
+        <button id="clearCompleted" class="text-button" type="button" disabled>Clear completed</button>
+      </div>
+
+      <p id="listStatus" class="list-status" aria-live="polite" aria-atomic="true"></p>
+      <ul id="taskList" class="task-list" aria-label="Tasks"></ul>
+
+      <div id="emptyState" class="empty-state" hidden>
+        <span class="empty-mark" aria-hidden="true">✓</span>
+        <h3 id="emptyTitle">No tasks yet</h3>
+        <p id="emptyCopy">Add the first task to begin planning.</p>
+      </div>
+    </section>
+
+    <section class="concept-section" id="concepts" aria-labelledby="concept-title">
+      <div class="section-heading">
+        <span class="section-number">I</span>
+        <div>
+          <p class="eyebrow">JavaScript in practice</p>
+          <h2 id="concept-title">The concepts behind the planner</h2>
+        </div>
+      </div>
+      <div class="concept-grid">
+        <article class="concept-card">
+          <span class="concept-index">01</span>
+          <h3>Modern ES6</h3>
+          <p>A <code>Task</code> class, <code>const</code>, <code>let</code>, arrow functions, destructuring, spread syntax and template literals keep the logic concise.</p>
+        </article>
+        <article class="concept-card">
+          <span class="concept-index">02</span>
+          <h3>DOM manipulation</h3>
+          <p>Each list item, status control and action button is created safely with DOM methods and updated from the task array.</p>
+        </article>
+        <article class="concept-card">
+          <span class="concept-index">03</span>
+          <h3>Event handling</h3>
+          <p>Submit, click and keyboard events make the interface interactive, while event delegation manages every task from one listener.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="result-section" id="result" aria-labelledby="result-title">
+      <div>
+        <p class="eyebrow">Experiment record</p>
+        <h2 id="result-title">Result &amp; learning outcome</h2>
+        <p>The planner demonstrates how application state and browser events can work together: every action updates the task array, then the interface is rendered from that current state.</p>
+      </div>
+      <div class="code-card" aria-label="Application flow">
+        <span class="code-label">Application flow</span>
+        <code>event → update state → render DOM</code>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Gopal Aggarwal</strong><br>SAP ID 590018885</p>
+      <p>Experiments 07 &amp; 08 · Backend Development Lab</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

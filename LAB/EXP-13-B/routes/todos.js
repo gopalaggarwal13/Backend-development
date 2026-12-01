@@ -1,0 +1,11 @@
+const router=require('express').Router(),Todo=require('../models/Todo');
+router.use(require('../middleware/auth'));
+const wrap=fn=>(req,res,next)=>Promise.resolve(fn(req,res)).catch(next);
+const filter=req=>({_id:req.params.id,user:req.userId});
+const fields=body=>Object.fromEntries(['title','description','completed','priority','dueDate'].filter(k=>Object.hasOwn(body,k)).map(k=>[k,body[k]]));
+router.get('/',wrap(async(req,res)=>{const todos=await Todo.find({user:req.userId}).sort({createdAt:-1});res.json({count:todos.length,todos})}));
+router.get('/:id',wrap(async(req,res)=>{const todo=await Todo.findOne(filter(req));res.status(todo?200:404).json(todo||{message:'Todo not found'})}));
+router.post('/',wrap(async(req,res)=>{const todo=await Todo.create({...fields(req.body),user:req.userId});res.status(201).json({todo})}));
+router.put('/:id',wrap(async(req,res)=>{const todo=await Todo.findOneAndUpdate(filter(req),{$set:fields(req.body)},{new:true,runValidators:true});res.status(todo?200:404).json(todo?{todo}:{message:'Todo not found'})}));
+router.delete('/:id',wrap(async(req,res)=>{const todo=await Todo.findOneAndDelete(filter(req));res.status(todo?200:404).json(todo?{message:'Todo deleted',todo}:{message:'Todo not found'})}));
+module.exports=router;

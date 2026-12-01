@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student directory demonstrating asynchronous requests with Fetch, JSON, XML and jQuery.">
+  <meta name="author" content="Gopal Aggarwal">
+  <title>Experiments 09–11 — Student Directory | Backend Development Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" async></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Experiments 9 through 11 overview">LAB<span>·09–10-11</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#directory">Student directory</a>
+        <a href="#courses">Courses</a>
+        <a href="#concepts">Core concepts</a>
+      </nav>
+      <p class="student-id">UPES · SAP ID 590018885</p>
+    </div>
+  </header>
+
+  <main class="sheet">
+    <section class="masthead" aria-labelledby="page-title">
+      <div>
+        <p class="tagline">Backend Development Lab · CSFS3008P · Experiments 09–10-11</p>
+        <h1 id="page-title">Student Directory</h1>
+        <p class="lede">Load the same student records from JSON, XML or a local Python API. Compare Fetch and jQuery requests and see how each updates the page.</p>
+        <p class="byline"><strong>Gopal Aggarwal</strong> · B.Tech CSE · SAP ID 590018885 · UPES Dehradun</p>
+        <a class="button button-light" href="#directory">Open the directory <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="accession">
+        <span>Experiments</span>
+        <strong>09–10-11</strong>
+        <span>AJAX · JSON · XML · jQuery</span>
+      </div>
+    </section>
+
+    <section class="objective-strip" aria-labelledby="objective-title">
+      <h2 class="eyebrow" id="objective-title">Assessment objective</h2>
+      <p>Fetch and parse remote data, handle failed requests, and update the directory without reloading the page.</p>
+    </section>
+
+    <section class="panel" id="directory" aria-labelledby="directory-title">
+      <div class="panel-heading">
+        <p class="eyebrow">Asynchronous requests</p>
+        <h2 id="directory-title">Student directory</h2>
+        <p>The Python API needs the local lab server. The jQuery controls need the CDN script.</p>
+      </div>
+
+      <fieldset class="control-panel">
+        <legend>Data sources</legend>
+        <div class="actions">
+          <button class="button button-primary" id="loadJson" type="button">JSON · Fetch</button>
+          <button class="button" id="loadXml" type="button">XML · Fetch</button>
+          <button class="button" id="loadJquery" type="button">JSON · jQuery</button>
+          <button class="button" id="loadApi" type="button">Python API</button>
+          <button class="button button-error" id="testError" type="button">Test HTTP error</button>
+        </div>
+        <p class="request-status" id="status" role="status">Select a data source to begin.</p>
+      </fieldset>
+
+      <fieldset class="control-panel">
+        <legend>Filter student records</legend>
+        <div class="filters">
+          <label for="search">Student name
+            <input id="search" type="search" placeholder="Search by name">
+          </label>
+          <label for="course">Course
+            <select id="course">
+              <option value="">All courses</option>
+              <option>B.Tech CSE</option>
+              <option>B.Tech IT</option>
+            </select>
+          </label>
+          <div class="actions">
+            <button class="button" id="filterNative" type="button">Filter · JS</button>
+            <button class="button" id="filterJquery" type="button">Filter · jQuery</button>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="results">
+        <h3 id="results-title">Student records</h3>
+        <p class="results-summary" id="resultsSummary" role="status">No student records loaded.</p>
+        <div class="table-wrap" id="studentResults" role="region" aria-labelledby="results-title" tabindex="0" hidden>
+          <table aria-labelledby="results-title">
+            <thead>
+              <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Course</th>
+                <th scope="col">Email</th>
+                <th scope="col">Semester</th>
+              </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel course-panel" id="courses" aria-labelledby="courses-title">
+      <div class="course-heading">
+        <div class="panel-heading">
+          <p class="eyebrow">Separate JSON dataset</p>
+          <h2 id="courses-title">Course directory</h2>
+          <p>Load course names independently of the student records.</p>
+        </div>
+        <button class="button button-primary" id="loadCourses" type="button">Load courses</button>
+      </div>
+      <p class="course-status" id="courseStatus" role="status"></p>
+      <ul class="course-list" id="courseList"></ul>
+    </section>
+
+    <section class="concept-section" id="concepts" aria-labelledby="concept-title">
+      <p class="eyebrow">Learning outcome</p>
+      <h2 id="concept-title">From HTTP response to page update</h2>
+      <div class="concept-grid">
+        <article>
+          <h3>Fetch</h3>
+          <p>Check the HTTP status, then read the response body or show an error.</p>
+        </article>
+        <article>
+          <h3>JSON and XML</h3>
+          <p>Parse a JSON array or XML elements into records with the same fields.</p>
+        </article>
+        <article>
+          <h3>jQuery AJAX</h3>
+          <p>Load the JSON file through <code>$.ajax()</code> and filter loaded records with <code>$.grep()</code>.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Gopal Aggarwal</strong><br>SAP ID 590018885</p>
+      <p>Experiments 09–10-11 · Backend Development Lab</p>
+      <div class="footer-links">
+        <a href="README.md">Lab report</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

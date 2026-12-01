@@ -1,0 +1,2 @@
+const mongoose=require('mongoose');
+module.exports=mongoose.model('Todo',new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User',required:true},title:{type:String,required:true,trim:true,maxlength:100},description:{type:String,trim:true,maxlength:500},completed:{type:Boolean,default:false},priority:{type:String,enum:['low','medium','high'],default:'medium'},dueDate:Date},{timestamps:true}));

@@ -1,0 +1,24 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "name": "Backend Development"
+    },
+    {
+      "id": 2,
+      "name": "Database Systems"
+    },
+    {
+      "id": 3,
+      "name": "Computer Networks"
+    },
+    {
+      "id": 4,
+      "name": "Operating Systems"
+    },
+    {
+      "id": 5,
+      "name": "Software Engineering"
+    }
+  ]
+}

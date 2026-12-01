@@ -1,0 +1,46 @@
+{% extends 'todo/base.html' %}
+
+{% block title %}Experiment 15A — Django To-Do List | Backend Development Lab{% endblock %}
+
+{% block content %}
+<section class="masthead" aria-labelledby="page-title">
+  <div>
+    <p class="eyebrow">Backend Development Lab · Experiment 15A</p>
+    <h1 id="page-title">My To-Do List</h1>
+    <p class="lede">Organize tasks with a simple Django application. SQLite saves the list between visits.</p>
+  </div>
+  <div class="objective">
+    <h2 class="eyebrow">Assessment objective</h2>
+    <p>Use Django views and reusable templates to create, list, complete and delete tasks.</p>
+  </div>
+</section>
+
+<div class="workspace">
+  {% include 'todo/add_task.html' %}
+
+  <section class="panel task-panel" id="tasks" aria-labelledby="tasks-title">
+    <div class="panel-header">
+      <div>
+        <h2 id="tasks-title">Tasks</h2>
+        <p class="panel-note">Newest first</p>
+      </div>
+      {% with count=tasks|length %}
+      <span class="task-count">{{ count }} task{{ count|pluralize }}</span>
+      {% endwith %}
+    </div>
+
+    {% if tasks %}
+    <ul class="task-list" role="list">
+      {% for task in tasks %}
+      {% include 'todo/task_item.html' with task=task %}
+      {% endfor %}
+    </ul>
+    {% else %}
+    <div class="empty-state">
+      <h3>No tasks yet</h3>
+      <p>Use the <a href="#task-title">task title field</a> to add your first task.</p>
+    </div>
+    {% endif %}
+  </section>
+</div>
+{% endblock %}

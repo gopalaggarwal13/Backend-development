@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal task workspace backed by Express, Mongoose and JWT authentication.">
+  <meta name="author" content="Gopal Aggarwal">
+  <title>Experiment 13-B — Personal Task Workspace | Backend Development Lab</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="#top" aria-label="Experiment 13-B overview">LAB <span>13-B</span></a>
+      <p>Backend Development Lab</p>
+      <a class="header-link" href="#workspace">Workspace</a>
+    </div>
+  </header>
+
+  <main class="frame sheet" id="workspace">
+    <section class="masthead" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Backend Development Lab · Experiment 13-B</p>
+        <h1 id="page-title">Personal Task Workspace</h1>
+        <p class="lede">Create, organize and complete tasks in an account backed by MongoDB.</p>
+      </div>
+      <div class="objective">
+        <p class="eyebrow">Assessment objective</p>
+        <p>Use JWT authentication to restrict task creation, retrieval, updates and deletion to the account that owns each task.</p>
+      </div>
+    </section>
+
+    <noscript><p class="message">Enable JavaScript to sign in and manage tasks.</p></noscript>
+    <p id="message" class="message" role="status"></p>
+
+    <section id="auth" class="auth-grid" aria-label="Access your workspace">
+      <div class="panel">
+        <h2>Sign in</h2>
+        <p class="panel-note">Use an existing test account.</p>
+        <form id="login" action="/api/auth/login" method="post">
+          <label for="login-email">Email</label>
+          <input id="login-email" name="email" type="email" autocomplete="username" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+          <button class="button button-primary" type="submit">Sign in</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h2>Create an account</h2>
+        <p class="panel-note">Use dummy details for this local lab.</p>
+        <form id="register" action="/api/auth/register" method="post">
+          <label for="register-username">Username</label>
+          <input id="register-username" name="username" minlength="3" autocomplete="nickname" required>
+          <label for="register-email">Email</label>
+          <input id="register-email" name="email" type="email" autocomplete="username" required>
+          <label for="register-password">Password</label>
+          <input id="register-password" name="password" type="password" minlength="6" autocomplete="new-password" aria-describedby="password-hint" required>
+          <p class="field-hint" id="password-hint">Use at least 6 characters.</p>
+          <button class="button button-primary" type="submit">Create account</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="dashboard" aria-labelledby="welcome" hidden>
+      <div class="workspace-heading">
+        <h2 id="welcome" tabindex="-1">My workspace</h2>
+        <button class="button" id="logout" type="button">Sign out</button>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel task-panel" aria-labelledby="tasks-title">
+          <div class="panel-heading">
+            <div>
+              <h2 id="tasks-title" tabindex="-1">My tasks</h2>
+              <p class="panel-note" id="taskSummary" role="status"></p>
+            </div>
+            <a class="editor-link" href="#task-editor">Add a task ↓</a>
+          </div>
+          <p class="empty-state" id="emptyTasks" hidden>No tasks yet. Add a task to get started.</p>
+          <ul class="task-list" id="list" role="list"></ul>
+        </section>
+
+        <section class="panel editor-panel" id="task-editor" aria-labelledby="editorTitle">
+          <h2 id="editorTitle">New task</h2>
+          <form id="todo" action="/api/todos" method="post">
+            <label for="task-title">Title</label>
+            <input id="task-title" name="title" maxlength="100" required>
+            <label for="task-description">Description <span class="field-hint">(optional)</span></label>
+            <textarea id="task-description" name="description" maxlength="500" rows="3"></textarea>
+            <label for="task-priority">Priority</label>
+            <select id="task-priority" name="priority">
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+              <option value="high">High</option>
+            </select>
+            <label for="task-date">Due date <span class="field-hint">(optional)</span></label>
+            <input id="task-date" name="dueDate" type="date">
+            <div class="form-actions">
+              <button class="button button-primary" id="saveTask" type="submit">Add task</button>
+              <button class="button" id="cancel" type="button" hidden>Cancel edit</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <p><strong>Gopal Aggarwal</strong> · B.Tech CSE · SAP ID 590018885 · UPES Dehradun</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

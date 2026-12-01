@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A Django to-do application that demonstrates reusable templates and SQLite persistence.">
+  <meta name="author" content="Gopal Aggarwal">
+  <title>{% block title %}Experiment 15A | Backend Development Lab{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'todo/style.css' %}">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="frame header-inner">
+      <a class="brand" href="{% url 'task_list' %}">LAB <span>15A</span></a>
+      <p class="course-name">Backend Development Lab</p>
+      <nav aria-label="Lab navigation">
+        <a href="{% url 'task_list' %}#tasks">Tasks</a>
+        <a href="{% url 'admin:index' %}">Django admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="frame sheet" id="main-content" tabindex="-1">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <p><strong>Gopal Aggarwal</strong> · B.Tech CSE · SAP ID 590018885 · UPES Dehradun</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

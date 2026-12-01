@@ -1,0 +1,382 @@
+:root {
+  color-scheme: light;
+  --paper: #f3f0eb;
+  --surface: #fffdf9;
+  --ink: #251f29;
+  --muted: #635b64;
+  --rule: #ddd5ce;
+  --plum: #4e3b55;
+  --plum-dark: #2c2432;
+  --plum-light: #f0eaf0;
+  --brass: #cba973;
+  --focus: #895132;
+  --error: #853747;
+  --font-title: Georgia, "Times New Roman", serif;
+  --font-ui: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --panel-padding: clamp(1.1rem, 4vw, 2.1rem);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.6 var(--font-ui);
+}
+
+h1, h2, p, dl {
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: var(--font-title);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+a {
+  color: var(--plum);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.frame {
+  width: min(68rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.site-header, .site-footer {
+  background: var(--surface);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+  color: var(--muted);
+}
+
+.header-inner, .footer-inner {
+  display: flex;
+  min-height: 4rem;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem 1.5rem;
+  padding-block: 0.75rem;
+  font-size: 0.82rem;
+}
+
+.brand {
+  color: var(--ink);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand span {
+  margin-left: 0.2em;
+  color: var(--plum);
+}
+
+.main-nav, .result-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 1.1rem;
+}
+
+.main-nav a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  color: var(--plum);
+  text-decoration: underline;
+}
+
+.sheet {
+  margin-block: clamp(1rem, 4vw, 2.75rem);
+}
+
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.25rem, 5vw, 3.5rem);
+  padding: clamp(1.35rem, 5vw, 3.75rem);
+  border-radius: 0.35rem 0.35rem 0 0;
+  background: var(--plum-dark);
+  color: #f8f2eb;
+}
+
+.masthead :focus-visible {
+  outline-color: var(--brass);
+}
+
+.eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--plum);
+  font: 750 0.73rem/1.5 var(--font-ui);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.masthead .eyebrow {
+  color: var(--brass);
+}
+
+.masthead h1, .result-panel h1 {
+  margin-bottom: 0.85rem;
+  font-size: clamp(2.2rem, 6.5vw, 4.5rem);
+  letter-spacing: -0.035em;
+}
+
+.lede {
+  max-width: 45ch;
+}
+
+.byline {
+  margin-top: 0.9rem;
+  color: #d8cdd9;
+  font-size: 0.82rem;
+}
+
+.route-map {
+  display: grid;
+  align-content: center;
+  gap: 0.25rem;
+  padding: 0.45rem 0 0.45rem clamp(1rem, 3vw, 2rem);
+  border-left: 1px solid #766778;
+}
+
+.route-map a {
+  display: flex;
+  min-height: 42px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.1rem 0.75rem;
+  color: #fffafd;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.route-map a + a {
+  border-top: 1px solid #635465;
+}
+
+.route-map a:hover span {
+  text-decoration: underline;
+}
+
+.route-map code {
+  color: var(--brass);
+}
+
+.objective {
+  padding: 0.9rem var(--panel-padding);
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--brass);
+  border-radius: 0 0 0.35rem 0.35rem;
+  background: var(--surface);
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+  margin-block: 1rem;
+}
+
+.panel {
+  min-width: 0;
+  padding: var(--panel-padding);
+  border: 1px solid var(--rule);
+  border-radius: 0.35rem;
+  background: var(--surface);
+}
+
+.panel h2 {
+  font-size: clamp(1.55rem, 3vw, 2.2rem);
+}
+
+.panel-note, .field-hint {
+  margin-top: 0.4rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+form {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+label {
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+label:not(:first-child) {
+  margin-top: 0.45rem;
+}
+
+input {
+  width: 100%;
+  min-height: 45px;
+  padding: 0.55rem 0.7rem;
+  border: 1px solid #a99da8;
+  border-radius: 0.25rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.field-hint {
+  margin-top: 0;
+  font-size: 0.78rem;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--plum);
+  border-radius: 0.25rem;
+  background: var(--surface);
+  color: var(--plum);
+  font: 700 0.9rem/1.4 var(--font-ui);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--plum-light);
+}
+
+.button-primary {
+  background: var(--plum);
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: var(--plum-dark);
+}
+
+form .button {
+  justify-self: start;
+  margin-top: 0.65rem;
+}
+
+.directory-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.result-panel {
+  border-top: 4px solid var(--plum);
+}
+
+.result-panel.is-error {
+  border-top-color: var(--error);
+}
+
+.result-panel.is-error .eyebrow {
+  color: var(--error);
+}
+
+.result-panel h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.result-actions {
+  margin-top: 1.4rem;
+}
+
+.account-details {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 38rem;
+  margin-top: 1rem;
+}
+
+.account-details div {
+  display: grid;
+  grid-template-columns: minmax(0, 8rem) minmax(0, 1fr);
+  gap: 0.1rem 1rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.account-details dt {
+  font-weight: 700;
+}
+
+.account-details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.table-wrap {
+  margin-top: 1rem;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 29rem;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+th, td {
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+th {
+  background: var(--plum-light);
+  color: var(--plum-dark);
+}
+
+td {
+  max-width: 24rem;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 42rem) {
+  .masthead, .account-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .header-inner, .footer-inner {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 28rem) {
+  .account-details div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

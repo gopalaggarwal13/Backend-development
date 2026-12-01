@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Backend Development Lab Experiment 13-A, a user management demo with Express, Mongoose and MongoDB.">
+  <meta name="author" content="Gopal Aggarwal">
+  <title>Experiment 13-A — User Management | Backend Development Lab</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="frame header-inner">
+      <a class="brand" href="/">LAB <span>13-A</span></a>
+      <nav class="main-nav" aria-label="Lab navigation">
+        <a href="#signup">Register</a>
+        <a href="#login">Log in</a>
+        <a href="/users">User directory</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="frame sheet">
+    <section class="masthead" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow">Backend Development Lab · Experiment 13-A</p>
+        <h1 id="page-title">User Management</h1>
+        <p class="lede">Create a test account, verify its credentials, and see how Express and Mongoose read and write MongoDB records.</p>
+        <p class="byline"><strong>Gopal Aggarwal</strong> · B.Tech CSE · SAP ID 590018885 · UPES Dehradun</p>
+      </div>
+      <nav class="route-map" aria-label="Express routes">
+        <p class="eyebrow">Express routes</p>
+        <a href="#signup"><span>Register</span><code>POST /signup</code></a>
+        <a href="#login"><span>Verify credentials</span><code>POST /login</code></a>
+        <a href="/users"><span>List accounts</span><code>GET /users</code></a>
+      </nav>
+    </section>
+
+    <section class="objective" aria-labelledby="objective-title">
+      <h2 class="eyebrow" id="objective-title">Assessment objective</h2>
+      <p>Define a Mongoose model, save a user with a bcrypt password hash, and query the collection through Express routes.</p>
+    </section>
+
+    <div class="account-grid">
+      <section class="panel" id="signup" aria-labelledby="signup-title">
+        <h2 id="signup-title">Register a user</h2>
+        <p class="panel-note">Use dummy details for this local lab.</p>
+        <form action="/signup" method="post">
+          <label for="signup-username">Username</label>
+          <input id="signup-username" name="username" autocomplete="username" required>
+          <label for="signup-email">Email</label>
+          <input id="signup-email" name="email" type="email" autocomplete="email" required>
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" aria-describedby="password-help" required>
+          <p class="field-hint" id="password-help">At least 6 characters. Maximum 72 bytes.</p>
+          <button class="button button-primary" type="submit">Create account</button>
+        </form>
+      </section>
+
+      <section class="panel" id="login" aria-labelledby="login-title">
+        <h2 id="login-title">Log in</h2>
+        <p class="panel-note">Use the credentials of a registered test account.</p>
+        <form action="/login" method="post">
+          <label for="login-username">Username</label>
+          <input id="login-username" name="username" autocomplete="username" required>
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+          <button class="button button-primary" type="submit">Verify credentials</button>
+        </form>
+      </section>
+    </div>
+
+    <section class="panel directory-panel" aria-labelledby="directory-title">
+      <div>
+        <h2 id="directory-title">Registered users</h2>
+        <p class="panel-note">View usernames, email addresses and registration dates from MongoDB.</p>
+      </div>
+      <a class="button" href="/users">Open user directory <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-inner">
+      <p><strong>Gopal Aggarwal</strong> · SAP ID 590018885</p>
+      <p>Experiment 13-A · Backend Development Lab</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,381 @@
+:root {
+  color-scheme: light;
+  --paper: #f1f0e9;
+  --surface: #fffdf8;
+  --ink: #202a24;
+  --muted: #525e54;
+  --rule: #d7dbd0;
+  --forest: #244637;
+  --dark: #172c24;
+  --sage: #e6ede4;
+  --brass: #d4bf90;
+  --focus: #88562d;
+  --error: #863b36;
+  --font-display: Georgia, "Times New Roman", serif;
+  --font-ui: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --panel-padding: clamp(1.1rem, 3vw, 2rem);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.6 var(--font-ui);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+h1, h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+a {
+  color: var(--forest);
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.frame {
+  width: min(70rem, calc(100% - 2rem));
+  margin-inline: auto;
+}
+
+.site-header, .site-footer {
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.site-header {
+  border-bottom: 1px solid var(--rule);
+}
+
+.site-footer {
+  border-top: 1px solid var(--rule);
+}
+
+.header-inner, .footer-inner {
+  display: flex;
+  min-height: 4rem;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.55rem 1.25rem;
+  padding-block: 0.7rem;
+  font-size: 0.8rem;
+}
+
+.brand {
+  color: var(--ink);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand span {
+  color: var(--forest);
+}
+
+.header-link {
+  font-weight: 700;
+}
+
+.sheet {
+  flex: 1;
+  margin-block: clamp(1rem, 4vw, 2.75rem);
+}
+
+.masthead {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(13rem, 1fr);
+  align-items: end;
+  gap: clamp(1.5rem, 5vw, 3.5rem);
+  padding: clamp(1.4rem, 5vw, 3.75rem);
+  border-bottom: 3px solid var(--brass);
+  border-radius: 0.35rem;
+  background: var(--dark);
+  color: #f7f3e9;
+}
+
+.eyebrow {
+  margin-bottom: 0.65rem;
+  color: var(--brass);
+  font-size: 0.72rem;
+  font-weight: 750;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.masthead h1 {
+  max-width: 13ch;
+  margin-bottom: 0.85rem;
+  font-size: clamp(2.25rem, 6.5vw, 4.75rem);
+  letter-spacing: -0.04em;
+}
+
+.lede, .objective {
+  color: #dce7dc;
+}
+
+.objective {
+  padding-left: 1.15rem;
+  border-left: 1px solid #668272;
+  font-size: 0.9rem;
+}
+
+.message {
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  border-left: 3px solid var(--forest);
+  background: var(--sage);
+  font-size: 0.88rem;
+}
+
+.message:empty {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.message[data-state="error"] {
+  border-color: var(--error);
+  background: #f7eae6;
+  color: var(--error);
+}
+
+.auth-grid, .dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.dashboard-grid {
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+}
+
+.panel {
+  min-width: 0;
+  padding: var(--panel-padding);
+  border: 1px solid var(--rule);
+  border-radius: 0.35rem;
+  background: var(--surface);
+}
+
+.panel h2, .workspace-heading h2 {
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  overflow-wrap: anywhere;
+}
+
+.workspace-heading, .panel-heading, .task-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+}
+
+.workspace-heading {
+  margin-top: 1.4rem;
+}
+
+.panel-note, .field-hint {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.panel-note {
+  margin-top: 0.35rem;
+}
+
+.editor-link {
+  flex-shrink: 0;
+  font-size: 0.82rem;
+  font-weight: 750;
+}
+
+form {
+  display: grid;
+  gap: 0.38rem;
+  margin-top: 1rem;
+}
+
+label {
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+label:not(:first-child) {
+  margin-top: 0.45rem;
+}
+
+label .field-hint {
+  font-weight: 400;
+}
+
+input, select, textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid #9da99e;
+  border-radius: 0.25rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid #a7b7a9;
+  border-radius: 0.25rem;
+  background: var(--surface);
+  color: var(--forest);
+  font: 700 0.84rem/1.35 var(--font-ui);
+  text-align: center;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: var(--sage);
+}
+
+.button-primary {
+  border-color: var(--forest);
+  background: var(--forest);
+  color: #fff;
+}
+
+.button-primary:hover {
+  background: var(--dark);
+}
+
+.button-danger {
+  border-color: #d0b4b1;
+  color: var(--error);
+}
+
+.button-danger:hover {
+  background: #f7eae6;
+}
+
+.button:disabled {
+  opacity: 0.62;
+  cursor: wait;
+}
+
+form > .button {
+  justify-self: start;
+  margin-top: 0.6rem;
+}
+
+.form-actions, .task-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.65rem;
+}
+
+.empty-state {
+  margin-top: 0.9rem;
+  padding: 1.1rem;
+  border: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.task-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-card {
+  margin-top: 0.85rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid #94ab99;
+  border-radius: 0.2rem;
+}
+
+.task-card[data-priority="high"] {
+  border-left-color: #98623c;
+}
+
+.task-card.is-completed {
+  border-left-color: #a7aea5;
+  background: #fafbf7;
+}
+
+.task-card h3 {
+  flex: 1 1 12rem;
+  color: var(--ink);
+  font-size: 1.02rem;
+  overflow-wrap: anywhere;
+}
+
+.task-description {
+  margin-top: 0.35rem;
+  color: var(--muted);
+  font-size: 0.89rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.task-meta, .task-state {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+
+.task-meta {
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 46rem) {
+  .masthead, .auth-grid, .dashboard-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .objective {
+    padding-top: 0.75rem;
+    padding-left: 0;
+    border-top: 1px solid #668272;
+    border-left: 0;
+  }
+}
+
+@media (max-width: 31rem) {
+  .header-inner > p {
+    display: none;
+  }
+}

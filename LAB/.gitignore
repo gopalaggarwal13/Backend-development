@@ -1,0 +1,10 @@
+
+# Local dependencies and environment
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+db.sqlite3
