@@ -3,23 +3,19 @@
 
 # Backend Development Portfolio
 
-### B.Tech Computer Science & Engineering
-### University of Petroleum and Energy Studies, Dehradun
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=34785A&center=true&vCenter=true&width=650&lines=Backend+Development+Portfolio;Learning+Through+Practical+Implementation;Frontend+%7C+Backend+%7C+Databases" alt="Animated introduction" />
 
-**Gopal Aggarwal | SAP ID: 590018885**
+### Gopal Aggarwal
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**B.Tech Computer Science & Engineering**
 
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+**SAP ID: 590018885 | UPES Dehradun**
 
-[![Live Portfolio](https://img.shields.io/badge/Visit-Live_Portfolio-214e3b?style=for-the-badge&logo=github)](https://gopalaggarwal13.github.io/backend-development/)
+![Experiments](https://img.shields.io/badge/Lab_Submissions-13-214e3b?style=for-the-badge)
+![Assignments](https://img.shields.io/badge/Assignments-02-34785a?style=for-the-badge)
+![Theory](https://img.shields.io/badge/Theory_Projects-06-52916b?style=for-the-badge)
+
+[![Portfolio](https://img.shields.io/badge/OPEN_LIVE_PORTFOLIO-214e3b?style=for-the-badge&logo=github)](https://gopalaggarwal13.github.io/backend-development/)
 
 </div>
 
@@ -27,94 +23,50 @@
 
 ## About This Repository
 
-This repository contains my academic coursework for the Backend Development course at UPES Dehradun.
+This repository contains my Backend Development coursework, including practical experiments, assignments, theory projects, source code, lab reports and execution screenshots.
 
-It documents practical implementations of frontend technologies, backend frameworks, database operations, authentication mechanisms and full-stack web applications.
-
-The repository includes lab experiments, practical reports, source code, theory projects, course assignments and available execution screenshots.
-
-## Student Information
-
-| Particular | Details |
-|---|---|
-| Name | Gopal Aggarwal |
-| SAP ID | 590018885 |
-| Course | Backend Development |
-| Program | B.Tech Computer Science & Engineering |
-| University | UPES Dehradun |
-| Academic Year | 2026 |
-| Live Portfolio | [Open Website](https://gopalaggarwal13.github.io/backend-development/) |
+The projects demonstrate my learning of web development, backend frameworks, database management, authentication and full-stack application development.
 
 ---
 
-## Table of Contents
+## Technology Stack
 
-- [Lab Experiments](#lab-experiments)
-- [Course Assignments](#course-assignments)
-- [Theory Projects](#theory-projects)
-- [Repository Structure](#repository-structure)
-- [Technologies Used](#technologies-used)
-- [Getting Started](#getting-started)
-- [Execution and Deployment](#execution-and-deployment)
-- [Learning Outcomes](#learning-outcomes)
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,nodejs,express,python,flask,fastapi,django,mongodb,postgres,git,github&perline=8" alt="Technology stack" />
+
+</div>
 
 ---
 
 ## Lab Experiments
 
-| Experiment | Description | Report | Demo / Output | Source Code |
-|---|---|---|---|---|
-| **EXP-1** | Web Page using HTML5 Elements | [Report](LAB/EXP-1/report.md) | [Live Demo](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-1/index.html) | [Code](LAB/EXP-1/) |
-| **EXP-2** | Web Page using Cascading Style Sheets | [Report](LAB/EXP-2/report.html) | [Live Demo](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-2/index.html) | [Code](LAB/EXP-2/) |
-| **EXP-3** | Responsive Web Design using HTML and CSS | [Report](LAB/EXP-3/README.md) | [Live Demo](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-3/index.html) | [Code](LAB/EXP-3/) |
-| **EXP-4** | Responsive Web Pages using Bootstrap and Tailwind CSS | [Report](LAB/EXP-4/README.md) | [Live Demo](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-4/index.html) | [Code](LAB/EXP-4/) |
-| **EXP-5** | JavaScript Arrays, Objects and Functions | [Report](LAB/EXP-5/README.md) | [Live Demo](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-5/index.html) | [Code](LAB/EXP-5/) |
-| **EXP-7 & 8** | JavaScript and Interactive Web Application | [Report](LAB/EXP-7-8/README.md) | [Live Demo](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-7-8/index.html) | [Code](LAB/EXP-7-8/) |
-| **EXP-9, 10 & 11** | Web Data Handling using JSON, XML and Server Requests | [Report](LAB/EXP-9-10-11/README.md) | [Documentation](LAB/EXP-9-10-11/README.md) | [Code](LAB/EXP-9-10-11/) |
-| **EXP-12** | Node.js, Express.js and EJS Templating | [Report](LAB/EXP-12/README.md) | [Screenshots](LAB/EXP-12/README.md) | [Code](LAB/EXP-12/) |
-| **EXP-12B** | Session-Based Login and To-Do List Manager | [Report](LAB/EXP-12-B/README.md) | [Screenshots](LAB/EXP-12-B/README.md) | [Code](LAB/EXP-12-B/) |
-| **EXP-13A** | Backend Web Application using Node.js and Express | [Report](LAB/EXP-13-A/report.md) | [Screenshots](LAB/EXP-13-A/screenshots/) | [Code](LAB/EXP-13-A/) |
-| **EXP-13B** | JWT Authentication and MongoDB To-Do Application | [Report](LAB/EXP-13-B/report.md) | [Documentation](LAB/EXP-13-B/README.md) | [Code](LAB/EXP-13-B/) |
-| **EXP-14** | PostgreSQL, MongoDB, CRUD Operations, JSONB and Indexing | [Report](LAB/EXP-14/README.md) | [Screenshots](LAB/EXP-14/screenshots/) | [Code](LAB/EXP-14/) |
-| **EXP-15A** | Django-Based To-Do List Application | [Report](LAB/EXP-15A/EXP-15.md) | [Screenshots](LAB/EXP-15A/screenshots/) | [Code](LAB/EXP-15A/) |
+| Experiment | Description | Report | Execution |
+|---|---|---|---|
+| EXP-1 | HTML5 Web Page | [Report](LAB/EXP-1/report.md) | [Live](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-1/index.html) |
+| EXP-2 | Cascading Style Sheets | [Report](LAB/EXP-2/report.md) | [Live](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-2/index.html) |
+| EXP-3 | Responsive Web Design | [Report](LAB/EXP-3/README.md) | [Live](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-3/index.html) |
+| EXP-4 | Bootstrap and Tailwind CSS | [Report](LAB/EXP-4/README.md) | [Live](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-4/index.html) |
+| EXP-5 | JavaScript Arrays, Objects and Functions | [Report](LAB/EXP-5/README.md) | [Live](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-5/index.html) |
+| EXP-7 & 8 | JavaScript and DOM Programming | [Report](LAB/EXP-7-8/README.md) | [Live](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-7-8/index.html) |
+| EXP-9, 10 & 11 | JSON, XML and Server Requests | [Report](LAB/EXP-9-10-11/README.md) | [Live Preview](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-9-10-11/index.html) |
+| EXP-12 | Node.js, Express and EJS | [Report](LAB/EXP-12/README.md) | [Screenshots](#exp-12) |
+| EXP-12-B | Session-Based Login and To-Do Manager | [Report](LAB/EXP-12-B/README.md) | [Screenshots](#exp-12-b) |
+| EXP-13-A | Express and MongoDB | [Report](LAB/EXP-13-A/report.md) | [Screenshots](#exp-13-a) |
+| EXP-13-B | JWT Authentication and To-Do Application | [Report](LAB/EXP-13-B/report.md) | [Live Preview](https://gopalaggarwal13.github.io/backend-development/LAB/EXP-13-B/public/index.html) |
+| EXP-14 | PostgreSQL, MongoDB and JSONB | [Report](LAB/EXP-14/README.md) | [Screenshots](#exp-14) |
+| EXP-15A | Django To-Do Application | [Report](LAB/EXP-15A/EXP-15.md) | [Screenshots](#exp-15a) |
 
-> Frontend experiments are available as live demonstrations through GitHub Pages. Server-dependent experiments include documentation and execution screenshots wherever available.
+> Server-dependent projects require local backend execution. Static frontend previews are provided wherever applicable.
 
 ---
 
-## Course Assignments
+## Assignments
 
-### Assignment 01 — Notes Management Application
-
-A browser-based notes management application demonstrating:
-
-- LocalStorage
-- JSON serialization and deserialization
-- Note creation, viewing, editing and deletion
-- Persistent browser storage
-- Interactive user interface
-
-**Technologies:** HTML, CSS, JavaScript
-
-[View Assignment Files](Theory/Assignment-01/) |
-[Open Live Demo](https://gopalaggarwal13.github.io/backend-development/Theory/Assignment-01/index.html)
-
-### Assignment 02 — PostgreSQL as SQL and NoSQL
-
-A practical implementation of relational and document-oriented database concepts using PostgreSQL and MongoDB.
-
-The assignment demonstrates:
-
-- Relational database operations
-- PostgreSQL JSONB data type
-- Flexible product attributes
-- Nested document queries
-- MongoDB collections and documents
-- SQL and NoSQL data handling
-
-**Technologies:** PostgreSQL, MongoDB, SQL, JSONB
-
-[View Assignment, Report and Execution Evidence](Theory/Assignment-02/)
+| Assignment | Description | Source |
+|---|---|---|
+| Assignment 01 | Notes Application using Browser Storage | [View Assignment](Theory/Assignment-01/) |
+| Assignment 02 | PostgreSQL and MongoDB | [View Assignment](Theory/Assignment-02/) |
 
 ---
 
@@ -122,216 +74,146 @@ The assignment demonstrates:
 
 | Project | Technology | Source Code |
 |---|---|---|
-| Express Demo | Node.js, Express | [View Project](Theory/Lecture1/express-demo/) |
-| Session Management | Express, Sessions | [View Project](Theory/Sessions/) |
-| Flask Backend | Python, Flask | [View Project](Theory/Flask/backend-project/) |
-| FastAPI Project | Python, FastAPI | [View Project](Theory/FastAPI/fastapi-project/) |
-| Server-Side Rendering | Python | [View Project](Theory/ssr-python/) |
-| EJS Views | Express, EJS | [View Project](Theory/views/) |
+| Express Demo | Node.js and Express | [View](Theory/Lecture1/express-demo/) |
+| Sessions | Express Sessions | [View](Theory/Sessions/) |
+| Flask Project | Python and Flask | [View](Theory/Flask/backend-project/) |
+| FastAPI Project | Python and FastAPI | [View](Theory/FastAPI/fastapi-project/) |
+| Server-Side Rendering | Python | [View](Theory/ssr-python/) |
+| EJS Views | Express and EJS | [View](Theory/views/) |
 
-### Dependency Files
+---
 
-- [Node.js Dependencies — package.json](Theory/package.json)
-- [Python Dependencies — requirements.txt](Theory/requirements.txt)
+## Execution Screenshots
+
+Actual screenshots captured during practical implementation.
+
+Click any image to view it in full resolution.
+
+### EXP-12
+
+<details open>
+<summary>Node.js, Express and EJS — 7 Screenshots</summary>
+
+<br>
+
+<a href="LAB/EXP-12/screenshots/1.png"><img src="LAB/EXP-12/screenshots/1.png" width="48%"></a>
+<a href="LAB/EXP-12/screenshots/2.png"><img src="LAB/EXP-12/screenshots/2.png" width="48%"></a>
+<a href="LAB/EXP-12/screenshots/3.png"><img src="LAB/EXP-12/screenshots/3.png" width="48%"></a>
+<a href="LAB/EXP-12/screenshots/4.png"><img src="LAB/EXP-12/screenshots/4.png" width="48%"></a>
+<a href="LAB/EXP-12/screenshots/5.png"><img src="LAB/EXP-12/screenshots/5.png" width="48%"></a>
+<a href="LAB/EXP-12/screenshots/6.png"><img src="LAB/EXP-12/screenshots/6.png" width="48%"></a>
+<a href="LAB/EXP-12/screenshots/7.png"><img src="LAB/EXP-12/screenshots/7.png" width="48%"></a>
+
+</details>
+
+### EXP-12-B
+
+<details open>
+<summary>Session-Based Login and To-Do Manager — 5 Screenshots</summary>
+
+<br>
+
+<a href="LAB/EXP-12-B/screenshots/1.png"><img src="LAB/EXP-12-B/screenshots/1.png" width="48%"></a>
+<a href="LAB/EXP-12-B/screenshots/2.png"><img src="LAB/EXP-12-B/screenshots/2.png" width="48%"></a>
+<a href="LAB/EXP-12-B/screenshots/3.png"><img src="LAB/EXP-12-B/screenshots/3.png" width="48%"></a>
+<a href="LAB/EXP-12-B/screenshots/4.png"><img src="LAB/EXP-12-B/screenshots/4.png" width="48%"></a>
+<a href="LAB/EXP-12-B/screenshots/5.png"><img src="LAB/EXP-12-B/screenshots/5.png" width="48%"></a>
+
+</details>
+
+### EXP-13-A
+
+<details open>
+<summary>Express and MongoDB — 3 Screenshots</summary>
+
+<br>
+
+<a href="LAB/EXP-13-A/screenshots/1.png"><img src="LAB/EXP-13-A/screenshots/1.png" width="48%"></a>
+<a href="LAB/EXP-13-A/screenshots/2.png"><img src="LAB/EXP-13-A/screenshots/2.png" width="48%"></a>
+<a href="LAB/EXP-13-A/screenshots/3.png"><img src="LAB/EXP-13-A/screenshots/3.png" width="48%"></a>
+
+</details>
+
+### EXP-14
+
+<details open>
+<summary>PostgreSQL, MongoDB and JSONB — 4 Screenshots</summary>
+
+<br>
+
+**PostgreSQL CRUD Operations**
+
+[![PostgreSQL CRUD](LAB/EXP-14/screenshots/01-postgresql-crud.png)](LAB/EXP-14/screenshots/01-postgresql-crud.png)
+
+**MongoDB Connection and Commands**
+
+[![MongoDB Connection](LAB/EXP-14/screenshots/02-mongodb-connection-and-commands.png)](LAB/EXP-14/screenshots/02-mongodb-connection-and-commands.png)
+
+**MongoDB Insert and Query**
+
+[![MongoDB Queries](LAB/EXP-14/screenshots/03-mongodb-insert-query.png)](LAB/EXP-14/screenshots/03-mongodb-insert-query.png)
+
+**PostgreSQL JSONB and Indexing**
+
+[![JSONB Indexing](LAB/EXP-14/screenshots/04-jsonb-indexing.png)](LAB/EXP-14/screenshots/04-jsonb-indexing.png)
+
+</details>
+
+### EXP-15A
+
+<details open>
+<summary>Django To-Do Application — 2 Screenshots</summary>
+
+<br>
+
+<a href="LAB/EXP-15A/screenshots/Screenshot%202026-12-01%20at%202.45.29%E2%80%AFPM.png"><img src="LAB/EXP-15A/screenshots/Screenshot%202026-12-01%20at%202.45.29%E2%80%AFPM.png" width="48%"></a>
+<a href="LAB/EXP-15A/screenshots/Screenshot%202026-12-01%20at%202.46.10%E2%80%AFPM.png"><img src="LAB/EXP-15A/screenshots/Screenshot%202026-12-01%20at%202.46.10%E2%80%AFPM.png" width="48%"></a>
+
+</details>
 
 ---
 
 ## Repository Structure
 
-```text
-backend-development/
-│
-├── index.md
-├── README.md
-├── .gitignore
-│
-├── LAB/
-│   ├── EXP-1/
-│   ├── EXP-2/
-│   ├── EXP-3/
-│   ├── EXP-4/
-│   ├── EXP-5/
-│   ├── EXP-7-8/
-│   ├── EXP-9-10-11/
-│   ├── EXP-12/
-│   ├── EXP-12-B/
-│   ├── EXP-13-A/
-│   ├── EXP-13-B/
-│   ├── EXP-14/
-│   └── EXP-15A/
-│
-└── Theory/
-    ├── Assignment-01/
-    ├── Assignment-02/
-    ├── FastAPI/
-    ├── Flask/
-    ├── Lecture1/
-    ├── Sessions/
-    ├── ssr-python/
-    ├── views/
-    ├── package.json
-    ├── requirements.txt
-    └── server.js
-```
-
-Individual experiment directories contain the relevant source files, reports, dependencies and available execution screenshots.
-
----
-
-## Technologies Used
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript |
-| CSS Frameworks | Bootstrap, Tailwind CSS |
-| JavaScript Backend | Node.js, Express.js |
-| Python Backend | Flask, FastAPI, Django |
-| Template Engines | EJS, Django Templates |
-| Relational Databases | PostgreSQL, SQLite |
-| Document Database | MongoDB |
-| Data Formats | JSON, XML, JSONB |
-| Authentication | Sessions, JWT |
-| Browser Storage | LocalStorage |
-| Version Control | Git, GitHub |
-| Deployment | GitHub Pages |
-| Development Environment | VS Code, macOS |
-
----
-
-## Getting Started
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/gopalaggarwal13/backend-development.git
-cd backend-development
-```
-
-### 2. Run a Frontend Experiment
-
-For macOS:
-
-```bash
-cd LAB/EXP-1
-open index.html
-```
-
-Frontend experiments can also be accessed directly through the live portfolio website.
-
-### 3. Run a Node.js Application
-
-Navigate to the required Node.js project directory.
-
-```bash
-npm install
-node server.js
-```
-
-Follow the individual experiment documentation for the application port and any additional configuration.
-
-### 4. Run a Python Application
-
-Navigate to the required Python project directory.
-
-```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Follow the project-specific README to start the application.
-
-### 5. Run the Django Application
-
-From the repository root:
-
-```bash
-cd LAB/EXP-15A
-
-python3 -m venv .venv
-source .venv/bin/activate
-
-pip install -r requirements.txt
-
-python manage.py migrate
-python manage.py runserver
-```
-
-Open:
-
-http://127.0.0.1:8000/
-
-### 6. Database Experiments
-
-For Experiment 14, PostgreSQL and MongoDB must be installed and running locally.
-
-The SQL and MongoDB scripts are available here:
-
-- [PostgreSQL Script](LAB/EXP-14/postgresql.sql)
-- [MongoDB Script](LAB/EXP-14/mongodb.js)
-- [Execution Screenshots](LAB/EXP-14/screenshots/)
-
-For projects requiring environment variables, use the provided example configuration and create a local `.env` file.
-
-Do not commit database credentials, JWT secrets or other sensitive configuration files.
-
----
-
-## Execution and Deployment
-
-The academic portfolio is hosted using GitHub Pages.
-
-**Live Website:**
-
-https://gopalaggarwal13.github.io/backend-development/
-
-GitHub Pages supports static frontend applications but does not execute Node.js, Python, Django, PostgreSQL or MongoDB servers.
-
-Therefore:
-
-- Static frontend projects include live demonstration links.
-- Backend applications include local execution instructions.
-- Available screenshots demonstrate application execution and database operations.
-- Source code is organized into individual experiment directories.
-
----
-
-## Learning Outcomes
-
-Through this coursework, I gained practical experience in:
-
-- Designing responsive web pages using HTML and CSS.
-- Developing interactive applications using JavaScript.
-- Working with JSON, XML and browser storage.
-- Implementing backend services using Node.js and Express.
-- Developing Python applications using Flask, FastAPI and Django.
-- Understanding REST APIs and server-side rendering.
-- Implementing session-based and JWT authentication.
-- Performing CRUD operations using SQL and NoSQL databases.
-- Working with PostgreSQL JSONB and database indexing.
-- Managing project repositories using Git and GitHub.
-- Documenting and demonstrating software implementations.
+    Backend-development/
+    ├── LAB/
+    │   ├── EXP-1/
+    │   ├── EXP-2/
+    │   ├── EXP-3/
+    │   ├── EXP-4/
+    │   ├── EXP-5/
+    │   ├── EXP-7-8/
+    │   ├── EXP-9-10-11/
+    │   ├── EXP-12/
+    │   ├── EXP-12-B/
+    │   ├── EXP-13-A/
+    │   ├── EXP-13-B/
+    │   ├── EXP-14/
+    │   └── EXP-15A/
+    ├── Theory/
+    │   ├── Assignment-01/
+    │   ├── Assignment-02/
+    │   ├── FastAPI/
+    │   ├── Flask/
+    │   ├── Lecture1/
+    │   ├── Sessions/
+    │   ├── ssr-python/
+    │   └── views/
+    ├── index.md
+    └── README.md
 
 ---
 
 <div align="center">
 
-## Author
-
-### Gopal Aggarwal
-
-**SAP ID: 590018885**
+### Developed by Gopal Aggarwal
 
 B.Tech Computer Science & Engineering
 
 University of Petroleum and Energy Studies
 
-Dehradun, Uttarakhand
+SAP ID: 590018885
 
-[GitHub Repository](https://github.com/gopalaggarwal13/backend-development)
-·
-[Live Portfolio](https://gopalaggarwal13.github.io/backend-development/)
-
-**Backend Development Academic Coursework | 2026**
+[Visit Live Portfolio](https://gopalaggarwal13.github.io/backend-development/)
 
 </div>
