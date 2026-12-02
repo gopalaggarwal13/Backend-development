@@ -295,7 +295,7 @@ SAP ID: 590018885</p>
 <div class="stats">
 <div class="stat"><strong>13</strong>Lab Submissions</div>
 <div class="stat"><strong>02</strong>Assignments</div>
-<div class="stat"><strong>06</strong>Theory Projects</div>
+<div class="stat"><strong>06</strong>Theory</div>
 </div>
 
 <div class="tags">
@@ -391,7 +391,7 @@ This portfolio documents my practical learning throughout the Backend Developmen
 
 </div>
 
-<h2 class="section-title" id="theory">04 / Theory Projects</h2>
+<h2 class="section-title" id="theory">04 / Theory</h2>
 
 {% assign theory = "Express Demo|Lecture1/express-demo;Session Management|Sessions;Flask Project|Flask/backend-project;FastAPI Project|FastAPI/fastapi-project;Server-Side Rendering|ssr-python;EJS Views|views" | split: ";" %}
 
